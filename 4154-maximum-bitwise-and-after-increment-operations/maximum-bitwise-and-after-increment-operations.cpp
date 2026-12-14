@@ -24,6 +24,7 @@ private:
                         | (mask & ((1LL << j) - 1));
 
             best = min(best, y - x);
+            return best;
         }
 
         return best;
